@@ -52,7 +52,7 @@ Each o-ring should receive a light coating of Molykote 111 or other suitable o-r
 
 The hydrophone element is located under a guard to protect the sensor element. The guard consists of four aluminum spacers, a 316 stainless steel circular plate, and a resin printed cover to minimize flow noise. The guard may be removed if desired by user (TODO: write guard maintenance).
 
-### Flashing
+## Flashing the DAQ microcontroller
 
 The DAQ microcontroller can be placed into bootloader mode in one of several ways:
 
