@@ -1,4 +1,4 @@
-SCARI is the Self Contained Acoustic Recording Instrument, a low power data acqusition system (DAQ) for passive acoustic monitoring and edge processing. Designed by Applied Ocean Sciences, SCARI delivers unmatched versatility, energy efficiency, and easy access to acoustic data.
+SCARI is the Self Contained Acoustic Recording Instrument, a low power data acquisition system (DAQ) for passive acoustic monitoring and edge processing. Designed by Applied Ocean Sciences, SCARI delivers unmatched versatility, energy efficiency, and easy access to acoustic data.
 
 ### Functional description
 
