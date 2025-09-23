@@ -1,5 +1,3 @@
-The DAQ microcontroller on the endcap assembly receives the sample data stream from the ADC, and performs low-power writes to an attached SD card. The data is recorded to `.wav` files, with header padding to preserve alignment of the recorded data with the card's erase cycle size, minimizing power consumption and maximizing card lifetime. Secondary functionality allows computation of spectrograms in real time, which are sent in a compact representation via UART, and transmission of raw sample values in near real time via USB to a Linux SBC.
-
 ### Flashing
 
 The DAQ microcontroller can be placed into bootloader mode in one of several ways:
