@@ -1,0 +1,1 @@
+The 2x8 header on the SCARI DAQ board has the following connections of interest to the user.
